@@ -3,11 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brolin Remunyanga | Full-stack developer</title>
-<meta name="description" content="Brolin Remunyanga is a full-stack developer in Harare, Zimbabwe, building web and mobile apps with Ruby on Rails, React, Next.js and React Native.">
-<meta property="og:title" content="Brolin Remunyanga | Full-stack developer">
+<title>Brolin Remunyanga | Ruby on Rails &amp; React Developer, Zimbabwe</title>
+<meta name="description" content="Full-stack developer in Harare building Ruby on Rails, React and React Native apps. See my projects, open-source gems and work history.">
+<meta property="og:title" content="Brolin Remunyanga | Ruby on Rails &amp; React Developer, Zimbabwe">
 <meta property="og:description" content="Rails, React and React Native apps, open-source gems, and tests that hold.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://brolinr.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<meta property="og:image" content="https://brolinr.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Brolin Remunyanga", "url": "https://brolinr.github.io/", "jobTitle": "Full-stack developer", "address": {"@type": "PostalAddress", "addressLocality": "Harare", "addressCountry": "ZW"}, "sameAs": ["https://github.com/brolinr", "https://linkedin.com/in/brolin-remunyanga"], "knowsAbout": ["Ruby on Rails", "React", "Next.js", "React Native", "TypeScript", "PostgreSQL"]}</script>
+<link rel="canonical" href="https://brolinr.github.io/">
 <meta name="theme-color" content="#16130F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316130F'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='34' font-weight='700' text-anchor='middle' fill='%23E8FF59'%3Eb%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,20 +26,18 @@ body{margin:0}
 html{scroll-behavior:smooth}
 a{color:#C81E34}a:hover{color:#8F1425}
 @keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .rise{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
-.caret{display:inline-block;width:9px;height:18px;background:#E8FF59;vertical-align:-3px;animation:blink 1.1s steps(1) infinite}
-.track{display:flex;width:max-content;animation:slide 38s linear infinite}
 .card{transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:rotate(0deg) translateY(-6px)!important;box-shadow:8px 8px 0 #16130F}
 .chip{transition:transform .15s ease}
 .chip:hover{transform:translateY(-2px)}
 .hl{background:linear-gradient(transparent 58%,#E8FF59 58%)}
-@media (prefers-reduced-motion: reduce){.rise,.caret,.track{animation:none}.card,.chip{transition:none}.card:hover,.chip:hover{transform:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion: reduce){.rise{animation:none}.card,.chip{transition:none}.card:hover,.chip:hover{transform:none!important}html{scroll-behavior:auto}}
 
 body{background:#F4F0E8}
 .out[hidden]{display:none}
+#cmd{flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid #5C554A;color:#EDE7DA;font:inherit;font-size:16px;caret-color:#E8FF59}
+#cmd:focus-visible{outline:2px solid #E8FF59;outline-offset:3px}
 button{font:inherit}
 @media (max-width:700px){
 .hero-h{font-size:46px!important}
@@ -109,7 +115,8 @@ button{font:inherit}
   <span style="color: #FF8FA0">timezone</span>: <span style="color: #9BE59B">"Africa/Harare (UTC+2)"</span>
 }</div>
 </div>
-<div style="margin-top: 14px"><span style="color: #E8FF59">irb(main):002&gt;</span> <span class="caret"></span></div>
+<div id="reply" role="status" style="color:#EDE7DA"></div>
+<form id="term-form" style="margin-top:14px;display:flex;gap:8px"><label for="cmd" style="color:#E8FF59">irb(main):002&gt;</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type help, then Enter"></form>
 </div>
 </div>
 <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center">
@@ -123,33 +130,15 @@ button{font:inherit}
 </div>
 </section>
 
-<section style="background: #16130F; color: #F4F0E8; padding: 22px 0; overflow: hidden" aria-label="Tech I work with">
-<div class="track">
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Ruby on Rails <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">React <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Next.js <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">React Native <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">TypeScript <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">RSpec <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">PostgreSQL <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Docker <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">GitHub Actions <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Kamal <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Cypress <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Node.js <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Ruby on Rails <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">React <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Next.js <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">React Native <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">TypeScript <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">RSpec <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">PostgreSQL <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Docker <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">GitHub Actions <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Kamal <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Cypress <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-<span style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 700; font-size: 28px; padding: 0 28px; white-space: nowrap">Node.js <span style="color: #E8FF59" aria-hidden="true">✺</span></span>
-
+<section aria-labelledby="bot-h" style="background:#16130F;color:#F4F0E8">
+<div style="max-width:1200px;margin:0 auto;box-sizing:border-box;padding:72px 32px">
+<h2 id="bot-h" class="sec-h" style="margin:0 0 16px;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:48px">Inside the WhatsApp delivery bot</h2>
+<p style="max-width:620px;line-height:1.6;margin:0 0 24px">A freelance Rails project that runs delivery jobs through WhatsApp. It has handled over 1,000 orders.</p>
+<ol style="max-width:620px;line-height:2;margin:0;padding-left:22px">
+<li>The bot publishes a delivery job to transporters.</li>
+<li>A transporter claims the job.</li>
+<li>The transporter marks the delivery as completed.</li>
+</ol>
 </div>
 </section>
 
@@ -272,6 +261,21 @@ button{font:inherit}
     c.addEventListener('click', function () { show(c.getAttribute('data-cmd')); });
   });
   show('now');
+  var input = document.getElementById('cmd');
+  var reply = document.getElementById('reply');
+  var cmds = ['now', 'projects', 'stack', 'contact'];
+  document.getElementById('term-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var raw = input.value.trim();
+    var cmd = raw.toLowerCase().replace(/^brolin\./, '');
+    input.value = '';
+    reply.textContent = '';
+    if (!raw) return;
+    if (cmds.indexOf(cmd) > -1) return show(cmd);
+    if (cmd === 'help') reply.textContent = '=> try: ' + cmds.join(', ');
+    else reply.textContent = 'NameError: unknown command "' + raw + '". Type help.';
+  });
+  chips.forEach(function (c) { c.addEventListener('click', function () { reply.textContent = ''; }); });
   function tick() {
     var t = '';
     try {
