@@ -1,43 +1,24 @@
-(function () {
-  if (!matchMedia("(max-width:860px)").matches) return;
-  var secs = [].slice.call(document.querySelectorAll("main>section")),
-    tr = document.querySelector(".tr");
-  function open(i, scroll) {
-    secs.forEach(function (s, k) {
-      s.classList.toggle("open", k === i);
-      tr.children[k].classList.toggle("on", k === i);
-      s.firstElementChild.setAttribute("aria-expanded", k === i);
-    });
-    if (scroll) secs[i].scrollIntoView({ behavior: "smooth" });
-  }
-  secs.forEach(function (s, i) {
-    var h = s.firstElementChild,
-      b = document.createElement("button");
-    h.tabIndex = 0;
-    h.setAttribute("role", "button");
-    b.setAttribute("aria-label", h.textContent);
-    b.innerHTML = "<span></span>";
-    tr.appendChild(b);
-    b.onclick = function () {
-      open(i, true);
-    };
-    h.onclick = function () {
-      open(i, true);
-    };
-    h.onkeydown = function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        open(i, true);
-      }
-    };
+const links = [...document.querySelectorAll(".desk .nav")];
+const sections = links.map((a) => document.querySelector(a.getAttribute("href")));
+function spy() {
+  let current = 0;
+  sections.forEach((s, i) => {
+    if (s.getBoundingClientRect().top < innerHeight * 0.2) current = i;
   });
-  document.querySelectorAll("header nav a").forEach(function (a) {
-    a.onclick = function () {
-      var i = secs.findIndex(function (s) {
-        return "#" + s.id === a.getAttribute("href");
-      });
-      if (i > -1) open(i);
-    };
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) current = links.length - 1;
+  links.forEach((a, i) => {
+    a.classList.toggle("active", i === current);
+    if (i === current) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
   });
-  open(0);
-})();
+}
+addEventListener("scroll", spy, { passive: true });
+addEventListener("resize", spy);
+spy();
+
+// Phone: keep the newly opened section's title in view
+document.querySelectorAll('.phone input[name="sec"]').forEach((radio) => {
+  radio.addEventListener("change", () => {
+    radio.parentElement.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
